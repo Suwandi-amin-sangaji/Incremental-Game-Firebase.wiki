@@ -88,7 +88,7 @@ Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 ---
 ## <a name="technicalOverview"></a>2. Technical Overview
 ### <a name="targetSystem"></a>2.1. Target System Requirements
-<strong>Platform/OS: </strong>Android 4.2.2 API Level 31 
+<strong>Platform/OS: </strong>Android 4.2.2 API Level 31 <br>
 <strong>RAM: </strong>512MB
 
 ### <a name="toolsUsed"></a>2.2. Tools Used
