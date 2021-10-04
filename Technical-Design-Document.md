@@ -257,3 +257,4 @@ _File save game_ akan disimpan di Storage Firebase, karena lebih mudah implement
 ---
 ## <a name="notes"></a>6. Other Notes
 Dokument Technical Design Document Untuk Menyelesaikan Tugas Dari Dilo Academy
+<p class="footer-text">Copyright &copy; by <a href="http://suwandiaminsangaji.xyz" target="_blank">Suwandi Amin Sangaji</a></p>
