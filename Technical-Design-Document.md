@@ -27,13 +27,7 @@ Incremental Game Firebase
             <td>05-10-2021</td>
             <td>0.1.1</td>
             <td>Suwandi A</td>
-            <td>Fix some formats</td>
-        </tr>
-        <tr>
-            <td>05-10-2021</td>
-            <td>0.1.2</td>
-            <td>Suwandi A</td>
-            <td>Change activity diagram</td>
+            <td>Memperbaiki beberapa format</td>
         </tr>
     </tbody>
 </table>
