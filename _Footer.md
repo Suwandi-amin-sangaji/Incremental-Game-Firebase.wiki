@@ -1,1 +1,0 @@
-<p class="footer-text">Copyright &copy; by <a href="http://suwandiaminsangaji.xyz" target="_blank">Suwandi Amin Sangaji</a></p>
