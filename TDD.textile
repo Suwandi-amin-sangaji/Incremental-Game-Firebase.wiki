@@ -9,3 +9,6 @@ Incremental Game Firebase
 
 
 <h2>Content Version History</h2>
+***
+
+Table Of Content
