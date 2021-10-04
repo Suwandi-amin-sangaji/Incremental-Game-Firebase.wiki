@@ -238,9 +238,9 @@ _File save game_ akan disimpan di Storage Firebase, karena lebih mudah implement
 ---
 ## <a name="technicalDesign"></a>4. Technical Design
 ### <a name="classDiagram"></a>4.1. Class Diagram
-![Class Diagram](https://i.imgur.com/loahbXf.jpg)
+![Class Diagram](https://drive.google.com/drive/u/0/folders/1F7pQjZO1_NOZB8NmumughoXOa7XoIvUz)
 ### <a name="activityDiagram"></a>4.2. Activity Diagram
-![Activity Diagram](https://i.imgur.com/QIVIxO5.jpg)
+![Activity Diagram](https://drive.google.com/drive/u/0/folders/1F7pQjZO1_NOZB8NmumughoXOa7XoIvUz)
 
 ---
 ## <a name="administrativeData"></a>5. Administrative Data
@@ -249,11 +249,11 @@ _File save game_ akan disimpan di Storage Firebase, karena lebih mudah implement
     <tbody>
         <tr>
             <td><strong>Email</strong></td>
-            <td>Send message to <a href="https://github.com/cloudenum">cloudenum</a> for information.</td>
+            <td>Send message to <a href="https://github.com/Suwandi-amin-sangaji">Suwandi Amin Sangaji</a> for information.</td>
         </tr>
     </tbody>
 </table>
 
 ---
 ## <a name="notes"></a>6. Other Notes
-Dokumen TDD ini digunakan untuk menyelesaikan tugas DiLo Game Academy.
+Dokument Technical Design Document Untuk Menyelesaikan Tugas Dari Dilo Academy
