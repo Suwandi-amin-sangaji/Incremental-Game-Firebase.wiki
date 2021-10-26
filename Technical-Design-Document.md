@@ -232,7 +232,7 @@ _File save game_ akan disimpan di Storage Firebase, karena lebih mudah implement
 ---
 ## <a name="technicalDesign"></a>4. Technical Design
 ### <a name="classDiagram"></a>4.1. Class Diagram
-![Class Diagram](https://photos.google.com/share/AF1QipO-3FZWbtUpVI_KfsyvDQqn-cQ376CSkkCubjlG98RoKbrsMMziqulLeSfF8Q6TaQ/photo/AF1QipO9ryldZyUYJTXVntLloPS0jY0dhW8DNbqONYhx?key=UUR6VmJ4NGxLV3daenNpN1Z5dUZVSmZONTI4LXJB)
+![Class Diagram](https://photos.app.goo.gl/FwDBjC8PmJaFWUiC8)
 ### <a name="activityDiagram"></a>4.2. Activity Diagram
 ![Activity Diagram](https://lh3.googleusercontent.com/Y_zhCYd4VX3X-WuTna9e3cum0bUciY-JJ_09Nqo_ioLpFjyqnzms1McvNi0wrEzEfCKS8eGwf-MSyd9X9IKBEpwOS_123gcjK7QtWz7eK4qrk5BHGF-5vdiW2TVQpzoslBNMauacdvWAMrofEwQf8ov8bYou2CJPX8B746U3xrghM-DIvVdG7zXkB81iip-IaTZyZiuHcW4JVcDb-zkMjAVbX0xO0pz4CpkcVgpxvhFRc5hh8svhMGU6bjds4_UITrZV2yZx-mf11bORkCIDKfmvq0sU9-z2KBwGTu4CAgP7rs4Uy1CaL7CgS5jXp-3wrVd1RGn5eVKqn9q6F8oQ7poOh6dQam7UMt55_mT5o2JyzLrbkvB5m4OC8o1JZ1NEr_0NDC2J38_fR2ZDHee5PBtbUWn4A30oghtEHMCWeRI-uwcHT37LWYlFzodpS7pVpnqCkD2xhlvn-q1yxU_JAKgdmRz6MBGmEYVvpHKo1eCS6MCHnKUOZD6x7iM8EeoJbV8CepeMfMo8W0MhxS7Gruza-ZnU2XaJm1oZZ6pLXu05CpuPdq9JxbKTXINK5wub-MoSt8-f2qPISsRRS_9Gm4H0N_95yGg4QDBcxXuN3qx2LIFIhyPodEYUAsasoPR_8utyLtjz3FoWvQp0W_xvoGD5cncLWRwIhmMcfEkSFk12__lrYJsegBg38h8jfCuJqAZOWgbwi_BHjmUU7-OrHL-e=w1277-h511-no?authuser=0)
 
